@@ -1,0 +1,74 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-replay"
+version = "0.1.0"
+description = "Deterministic flight recorder & time-travel debugger for AI agents using portable SQLite cassettes."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [
+    { name = "Amit Kumar Gupta" },
+]
+keywords = [
+    "ai-agents",
+    "llm",
+    "testing",
+    "replay",
+    "debugger",
+    "sqlite",
+    "sdet",
+    "ci-cd",
+    "mcp",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Software Development :: Debuggers",
+]
+dependencies = [
+    "rich>=13.9.0",
+    "typer>=0.12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pip-audit>=2.7.0",
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.7.0",
+]
+
+[project.scripts]
+agent-replay = "agent_replay.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/yoursamitgupta/agent-replay"
+Repository = "https://github.com/yoursamitgupta/agent-replay"
+Documentation = "https://github.com/yoursamitgupta/agent-replay#readme"
+Issues = "https://github.com/yoursamitgupta/agent-replay/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_replay"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

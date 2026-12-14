@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "tool": "agent-replay",
+  "version": "0.1.0",
+  "timestamp_utc": "2026-12-13T18:47:58.661742+00:00",
+  "duration_ms": 122.306,
+  "status": "ok",
+  "metrics": {
+    "benchmarks": [
+      {
+        "steps": 4,
+        "replay_median_ms": 0.164,
+        "replay_p95_ms": 0.189,
+        "diff_median_ms": 0.31
+      },
+      {
+        "steps": 20,
+        "replay_median_ms": 0.227,
+        "replay_p95_ms": 0.255,
+        "diff_median_ms": 0.411
+      },
+      {
+        "steps": 50,
+        "replay_median_ms": 0.361,
+        "replay_p95_ms": 0.375,
+        "diff_median_ms": 0.62
+      }
+    ]
+  }
+}
