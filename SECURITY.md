@@ -25,4 +25,4 @@
 ## Reporting a Vulnerability
 
 Please **do not** open a public GitHub issue for security vulnerabilities.
-Email security reports privately to **amitgupta.tci@gmail.com** with reproduction details and `agent-replay --version`. We acknowledge reports within 48 hours.
+Email security reports privately to **32707843+yoursamitgupta@users.noreply.github.com** with reproduction details and `agent-replay --version`. We acknowledge reports within 48 hours.
